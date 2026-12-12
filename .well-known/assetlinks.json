@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.weghauxenergy.erp",
+        "sha256_cert_fingerprints": ["C9:89:CB:F4:3C:D2:4B:D5:4C:F1:EF:71:A6:C5:D0:94:08:CC:8B:CE:20:FC:D9:B9:BA:65:DB:A7:72:01:F2:84"]
+      }
+    }]
